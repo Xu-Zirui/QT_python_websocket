@@ -1,0 +1,57 @@
+# IDE and editor specific files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+
+# Python backend specific ignores
+/python_backend/venv/
+/python_backend/__pycache__/
+/python_backend/*.pyc
+/python_backend/.env
+/python_backend/.pytest_cache/
+/python_backend/htmlcov/
+/python_backend/.coverage
+
+# Node.js / Electron UI specific ignores
+node_modules/
+/electron_ai_ui/node_modules/
+/electron_ai_ui/dist/
+/electron_ai_ui/.electron/
+# The package-lock.json is often committed, but can be ignored if your team has a
+# strict dependency update policy. Uncomment the line below to ignore it.
+# /electron_ai_ui/package-lock.json
+
+# Qt / C++ build artifacts
+/qt_core/Makefile
+/qt_core/*.o
+/qt_core/moc_*.cpp
+/qt_core/moc_*.h
+/qt_core/moc_predefs.h
+/qt_core/.qmake.stash
+/qt_core/*.pro.user
+/qt_core/qt_core
+
+# General build outputs
+build/
+dist/
+
+# Temporary files
+*.tmp
+
+# plan file
+plan.md
